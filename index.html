@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piano Tiles - Canon</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="game-container">
+
+    <h1>Piano Tiles</h1>
+
+    <div id="score-bar">
+      <div class="stat">
+        <span class="label">Score</span>
+        <span class="value" id="score">0</span>
+      </div>
+      <div class="stat">
+        <span class="label">Meilleur</span>
+        <span class="value" id="best">0</span>
+      </div>
+      <div class="stat">
+        <span class="label">Vitesse</span>
+        <span class="value" id="speed-label">1x</span>
+      </div>
+    </div>
+
+    <div id="wrapper">
+      <canvas id="canvas" width="300" height="480"></canvas>
+      <div id="overlay">
+        <h2 id="overlay-title">Piano Tiles</h2>
+        <p id="overlay-msg">Clique sur les tuiles noires<br>ou utilise les touches <strong>Q · S · D</strong></p>
+        <button id="startBtn">Jouer</button>
+      </div>
+    </div>
+    <div id="keys-hint">
+      <div class="key-label" id="kq">Q</div>
+      <div class="key-label" id="ks">S</div>
+      <div class="key-label" id="kd">D</div>
+    </div>
+
+  </div>
+
+  <script src="js/game1.js"></script>
+
+</body>
+</html>
